@@ -95,7 +95,6 @@ const readme = `# Coffee themes for Omarchy
 This repo has 82 coffee themes for [Omarchy](https://omarchy.org), from espresso to Italian roast. Each theme has a night variant and a day variant. That makes 164 Omarchy themes. Each variant has a 16-color ANSI palette, 5 backgrounds at 6K and a steam video.
 
 - Site: [${SITE.replace('https://', '')}](${SITE})
-- Promo video: [\`site/assets/promo.mp4\`](site/assets/promo.mp4), all 82 drinks, one per beat
 - Screenshots: real captures of an Omarchy desktop with each variant applied
 - Backgrounds: 820 images at 6K, 6144×3456, and 164 steam videos at 3840×2160
 
