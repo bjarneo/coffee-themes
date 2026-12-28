@@ -178,21 +178,18 @@ The variant names are \`night\` and \`day\`. The script writes a \`.coffee-theme
 
 ### Apply with Aether
 
-[Aether](https://github.com/omacom/aether) can apply a theme straight from the [site](${SITE}). Open a drink, pick a variant and a background, and select 1 of these buttons:
+[Aether](https://github.com/omacom/aether) can apply a theme from its web address. On the [site](${SITE}), open a drink, pick a variant and a background, then select **Copy Aether command**. Run the command in a terminal:
 
-| Button | Result |
-| --- | --- |
-| Apply with Aether | Aether loads the palette and the background, then applies them at once through its own theme. |
-| Install as Omarchy theme | Aether adds the variant to \`~/.config/omarchy/themes\` and activates it at once. This stops if a theme with the same name exists, for example after \`install.sh\`. |
-| Open in editor | Aether opens the palette in its editor. Nothing changes until you select Apply. |
-
-Aether stops a download after 60 seconds. On a slow connection, a 6K background can take longer, so the links download a 3840×2160 copy from \`site/assets/aether/\`. GitHub does not render \`aether://\` links, so use the site or build a link yourself:
-
-\`\`\`text
-aether://apply?colors=${SITE}/mocha/night/colors.toml&wallpaper=${SITE}/assets/aether/mocha/night/1-latte-art.jpg&silent=true
+\`\`\`bash
+aether --import-colors-toml ${SITE}/mocha/night/colors.toml \\
+    --wallpaper ${SITE}/assets/aether/mocha/night/1-latte-art.jpg
 \`\`\`
 
-Add \`&as_omarchy_theme=mocha-night\` to install the variant. Use \`&edit=true\` instead of \`&silent=true\` to open the editor.
+The command changes your theme at once, through the theme of Aether. A \`day\` variant has \`mode = "light"\` in \`colors.toml\`, so Aether switches to light mode.
+
+Aether stops a download after 60 seconds. On a slow connection, a 6K background can take longer, so the command downloads a 3840×2160 copy from \`site/assets/aether/\`.
+
+To edit a theme that you installed with \`install.sh\`, open **Library** in Aether, then **System themes**, then select **Edit**.
 
 ### Name conflicts
 
